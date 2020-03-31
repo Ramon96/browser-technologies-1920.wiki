@@ -79,3 +79,7 @@ In safari lijken de a tags focussen. Daardoor kan niet helemaal goed door de pag
 Al was het ff oefenen hoe een screenreader werkt. Was mijn website wel goed toegankelijk door middel van een screen reader.
 Een screenreader zal goed werken zolang je semantische html hebt en niet doormiddel van tabindex de tab order verstoort.
 Je kan dit testen door op windows je narrator aan te zetten, en op mac in je accesability settings te gaan en daar Voice over aan te zetten. Ik heb deze test uitgevoerd door me beeldscherm uit te zetten en geprobeerd om met alleen geluid naar de detail pagina te gaan binnen me website en hier de nodige informatie uit te halen.
+
+# Disclaimer 
+
+Vanwege het coronavirus is het voor mij helaas niet meer mogelijk foto's te maken van de mobiele devices hoe het eruit ziet. 
